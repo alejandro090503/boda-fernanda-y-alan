@@ -5,8 +5,3 @@ __pycache__
 .vercel
 .env*
 _src/prueba*
-_src/estudio/trabajo
-_src/estudio/salida
-_src/estudio/cola
-_src/viva.log
-_src/sobre-nuevo.webp
