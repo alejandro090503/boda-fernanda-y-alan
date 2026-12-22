@@ -1,0 +1,82 @@
+[
+ {
+  "archivo": "assets/portada-novios.webp",
+  "tipo": "imagen",
+  "formato": "1080x1440 vertical",
+  "transparente": false,
+  "referencias": [
+   "assets/portada.webp"
+  ],
+  "prompt": "Ilustración vertical de 1080x1440 de una pareja de novios vista de espaldas, tomada de la mano, caminando hacia la puerta del Templo de Santa María Tonantzintla en Puebla: fachada barroca de ladrillo y azulejo, torre con campanario a la izquierda, remate curvo con balaustrada, ventana central y arco adornado en la entrada. Usa la imagen adjunta como referencia exacta de la arquitectura y del encuadre. Ella lleva vestido blanco largo con velo que se extiende sobre el piso; él, traje formal. Están centrados en el tercio inferior y ocupan una cuarta parte de la altura; no se les ve el rostro. El 25 % superior es cielo de papel marfil liso y vacío, para colocar los nombres encima. Los bordes izquierdo, derecho e inferior se deshacen en el papel. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ },
+ {
+  "archivo": "assets/portada-novios.mp4",
+  "tipo": "video",
+  "formato": "1080x1440 vertical, 8 s, sin sonido",
+  "transparente": false,
+  "referencias": [
+   "assets/portada-novios.webp"
+  ],
+  "prompt": "Video de 8 segundos a partir de la imagen adjunta, con cámara fija y el encuadre exacto de la imagen. Los novios, de espaldas y tomados de la mano, avanzan dos pasos lentos hacia la puerta del templo. El velo ondea con una brisa suave, motas de polvo de oro flotan de abajo hacia arriba y la luz dorada recorre la fachada de izquierda a derecha. El edificio no se mueve ni se deforma. No se ven rostros, no aparecen personas nuevas y no hay cortes. Movimiento sereno y continuo; el último cuadro queda quieto. El cielo superior permanece marfil y vacío. Conserva la técnica de la imagen durante todo el video. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ },
+ {
+  "archivo": "sobre.webp",
+  "tipo": "imagen",
+  "formato": "1080x1920 vertical",
+  "transparente": false,
+  "referencias": [
+   "sobre.webp"
+  ],
+  "prompt": "Fotografía cenital realista de 1080x1920 de un sobre de papel algodón marfil que llena todo el encuadre, de borde a borde. El papel lleva en relieve seco, sin tinta, la yesería barroca de Santa María Tonantzintla: roleos, hojas de acanto, granadas, flores y querubines pequeños. La solapa triangular baja desde arriba y termina en el centro. Ahí hay un sello de lacre dorado mate, redondo, con borde irregular de cera y una orla fina, y al centro las iniciales F & A en letras romanas con serifa, en relieve, nítidas y bien centradas. Luz natural suave desde la esquina superior izquierda, con sombras delicadas. Paleta: marfil #FFFCF5, champán #F7E7CE y oro #D4AF37. No hay más texto que F & A. Sin manos, sin mesa, sin flores sueltas, sin listones y sin marcas de agua."
+ },
+ {
+  "archivo": "sobre.mp4",
+  "tipo": "video",
+  "formato": "1080x1920 vertical, 8 s, sin sonido",
+  "transparente": false,
+  "referencias": [
+   "sobre.webp"
+  ],
+  "prompt": "Video de 8 segundos a partir de la imagen adjunta, con cámara cenital fija. El primer cuadro es idéntico a la imagen. Durante el primer segundo, un brillo cálido cruza el sello dorado con las iniciales F & A. Después el sello se despega entero junto con la solapa, que se abre hacia arriba con un movimiento lento y natural de papel grueso. De adentro sale una luz dorada muy suave con motas de polvo de oro, que crece hasta cubrir todo el cuadro. Termina en un color marfil liso #FFFCF5, sin objetos. Las letras F & A no cambian ni se deforman mientras se ven. Sin manos, sin texto adicional, sin cortes y sin movimiento de cámara. Papel algodón marfil con relieve de yesería barroca y lacre dorado mate, con aspecto fotográfico realista."
+ },
+ {
+  "archivo": "assets/quinta.webp",
+  "tipo": "imagen",
+  "formato": "900x1170 vertical",
+  "transparente": false,
+  "referencias": [
+   "foto real de Quinta Tlapanco que mande la pareja"
+  ],
+  "prompt": "Ilustración vertical de 900x1170 del jardín de la quinta que aparece en la fotografía adjunta, preparado para una boda al atardecer. Respeta la arquitectura, los árboles y la distribución reales de la fotografía; no inventes edificios. Agrega solo guirnaldas de focos cálidos y mesas largas con arreglos florales. No hay personas. La composición deja aire en la parte superior, porque se mostrará dentro de un arco de medio punto. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ },
+ {
+  "archivo": "assets/ic-misa.webp",
+  "tipo": "imagen",
+  "formato": "800x800",
+  "transparente": true,
+  "referencias": [
+   "assets/portada.webp"
+  ],
+  "prompt": "Ilustración pequeña de 800x800, aislada sobre fondo transparente, de la fachada del Templo de Santa María Tonantzintla en Puebla vista de frente: torre con campanario a la izquierda, remate curvo con balaustrada y arco de entrada, con dos ramas de hojas en la base. Usa la imagen adjunta como referencia de la arquitectura. Dibujo simplificado que se entienda a 120 píxeles, centrado y completo, sin sombra en el piso. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ },
+ {
+  "archivo": "assets/ic-coctel.webp",
+  "tipo": "imagen",
+  "formato": "800x800",
+  "transparente": true,
+  "referencias": [
+   "assets/ic-misa.webp"
+  ],
+  "prompt": "Ilustración pequeña de 800x800, aislada sobre fondo transparente, de dos copas altas de champaña que brindan, con burbujas finas y una rama de hojas de acanto y flores de yesería en la base. Usa la imagen adjunta solo como referencia de trazo y grosor de línea, para que ambas parezcan de la misma mano. Dibujo simplificado que se entienda a 120 píxeles, centrado y completo, sin sombra en el piso. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ },
+ {
+  "archivo": "assets/fondo-yeseria.webp",
+  "tipo": "imagen",
+  "formato": "1080x1920 vertical",
+  "transparente": false,
+  "referencias": [
+   "assets/yeseria-1.webp"
+  ],
+  "prompt": "Fondo decorativo plano en 2D, vertical, de 1080x1920. Dos ramajes de yesería barroca de Tonantzintla, con roleos, hojas de acanto, granadas, flores y un querubín pequeño en cada uno, entran solo por la esquina superior izquierda y la esquina inferior derecha, y se desvanecen hacia el centro. El 65 % central queda como papel marfil #FFFCF5 completamente limpio, para poner texto encima. Los ramajes son tenues, al 40 % de intensidad. Los bordes superior e inferior terminan en el mismo marfil liso, para unirse con otras secciones sin que se note la junta. Ilustración plana, sin perspectiva, sin sombras proyectadas y sin objetos realistas. Estilo: aguada de oro sobre papel marfil, como un grabado antiguo coloreado con tinta dorada. Una sola gama monocroma: sombras ocre dorado #7F5C12, medios tonos oro #D4AF37, luces #FEE4A8 y champán #F7E7CE, y papel marfil #FFFCF5 en los blancos. Pincelada suave con contorno fino de tinta ocre, relieve de yesería barroca poblana, luz cálida de tarde. Sin otros colores, sin negro puro, sin texto, sin letras, sin marcos, sin marcas de agua."
+ }
+]

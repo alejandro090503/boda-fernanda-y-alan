@@ -1,0 +1,42 @@
+<p class="rsvp2-hi" id="rsvpHi" style="display:none"></p>
+    <span class="rsvp-deadline" id="rsvpDeadline">Fecha límite para confirmar: 26 de marzo de 2027</span>
+    <p class="rsvp2-note" id="rsvpPasesNote"></p>
+    <div class="rsvp2-pases" id="rsvpPasesBox" style="display:none">
+      <span class="rsvp2-pases-lbl">Pases</span>
+      <span class="rsvp2-pases-num" id="rsvpPasesNum">1</span>
+    </div>
+
+    <div class="rsvp2-bandeja" id="rsvpBandeja">
+      <div class="rsvp2-block" id="rsvpNameBlock" style="display:none">
+        <label class="rsvp2-lbl" for="rsvpNombre">Tu nombre completo</label>
+        <input type="text" id="rsvpNombre" class="rsvp2-input" placeholder="Nombre y apellido" autocomplete="name" maxlength="80">
+      </div>
+      <p class="rsvp2-lbl" id="rsvpAsistLbl">¿Asistirás?</p>
+      <div class="rsvp2-toggle" role="group" aria-labelledby="rsvpAsistLbl">
+        <button class="rsvp2-tbtn" id="rsvpYes" type="button" aria-pressed="false">¡Con mucho gusto!</button>
+        <button class="rsvp2-tbtn" id="rsvpNo" type="button" aria-pressed="false">No podré asistir</button>
+      </div>
+      <div class="rsvp2-fields" id="rsvpFields" style="display:none"></div>
+      <div class="rsvp2-block" id="rsvpMsgBlock" style="display:none;margin-top:16px">
+        <label class="rsvp2-lbl" for="rsvpMsg">Mensaje para los novios (opcional)</label>
+        <textarea id="rsvpMsg" class="rsvp2-input" rows="4" maxlength="500" placeholder="Déjales unas palabras…"></textarea>
+      </div>
+      <button class="btn rsvp2-btn" id="rsvpConfirmBtn" type="button"><span id="rsvpBtnText">Confirmar asistencia</span></button>
+      <p class="rsvp2-fb" id="rsvpFeedback" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="rsvp2-gracias" id="rsvpGracias" style="display:none">
+      <svg class="rsvp2-gracias-ico" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21C6 17 3 13.5 3 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 2.5C21 13.5 18 17 12 21z"/></svg>
+      <p class="rsvp2-gracias-ttl" id="rsvpGraciasTtl"></p>
+      <p class="rsvp2-gracias-sub" id="rsvpGraciasSub"></p>
+      <button class="rsvp2-edit" id="rsvpEditar" type="button">Modificar mi respuesta</button>
+    </div>
+
+    <div class="rsvp2-qr" id="qrSection" style="display:none">
+      
+      <p class="rsvp2-qr-ttl">Tus códigos de acceso</p>
+      <p class="rsvp2-qr-hint">Presenta tu código QR el día del evento.<br>Puedes mostrarlo desde tu celular o descargarlo.</p>
+      <div class="rsvp2-qr-grid" id="qrGrid"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+  

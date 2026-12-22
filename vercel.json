@@ -1,0 +1,1 @@
+{"redirects":[{"source":"/album","destination":"https://panel-invitados-qr.vercel.app/subir/fernanda-y-alan","permanent":false}],"headers":[{"source":"/(assets/.*|cancion.mp3|sobre.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]}]}
