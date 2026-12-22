@@ -329,7 +329,7 @@ var term=false;
 function fin(){if(term)return;term=true;H.classList.add('abierta');so.classList.add('fin');viva();document.body.style.overflow='';setTimeout(function(){so.remove();entra();auto()},900)}
 function abre(){if(ab)return;ab=true;toca();if(RM){fin();return}var p;try{p=sv.play()}catch(e){}
   sv.addEventListener('playing',function(){so.classList.add('va')},{once:true});sv.addEventListener('ended',fin);
-  if(p&&p.catch)p.catch(fin);setTimeout(fin,4200)}
+  if(p&&p.catch)p.catch(fin);setTimeout(fin,8200)}
 so.addEventListener('click',abre);so.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abre()}});
 document.body.style.overflow='hidden';if(!location.hash)scrollTo(0,0);
 if(/[?&]directo/.test(location.search)){ab=term=true;so.remove();document.body.style.overflow='';H.classList.add('abierta');entra()}
